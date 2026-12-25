@@ -1,7 +1,8 @@
+```html
 <div align="center">
   <h1>Ankit Mohanty</h1>
-  <h3>Engineer & Software Developer</h3>
-  <p>24. I like to build things.</p>
+  <h3>Software Engineer | Full Stack Developer | AI/ML Enthusiast</h3>
+  <p>Building things, exploring ideas, and turning problems into software.</p>
 </div>
 
 <p align="center">
@@ -12,8 +13,6 @@
 
 ---
 
-
-
 ## 🔷 my goto stack
 
 **typescript** · **javascript** · **python** · **react** · **next.js** · **node.js** · **express** · **mongodb** · **postgresql** · **redis** · **graphql** · **aws** · **docker** · **tailwind**
@@ -22,16 +21,30 @@
 
 ## 🔷 building from zero
 
-I build from zero. Whether it's frontend, backend, full-stack applications, or AI-powered experiences, I work across the entire development lifecycle. From UI/UX to deployment to user feedback, I care less about technology debates and more about delivering results that people love using.
+I enjoy building software from the ground up. I work across frontend, backend, mobile applications, cloud infrastructure, and AI-powered solutions.
+
+From designing interfaces and building APIs to integrating intelligent features and deploying applications, I enjoy working across the entire development lifecycle. My focus is on solving real problems and building software that people actually find useful.
+
+---
+
+## 🔷 exploring AI & machine learning
+
+I'm interested in the intersection of software engineering and artificial intelligence.
+
+* **Generative AI:** Building AI-powered applications using LLMs, prompt engineering, and AI APIs.
+* **AI Integration:** Connecting machine learning models and intelligent services with real-world applications.
+* **RAG Systems:** Exploring retrieval-augmented generation, vector databases, embeddings, and semantic search.
+* **Machine Learning:** Learning model fundamentals, data processing, model evaluation, and practical ML applications.
+* **AI Agents:** Exploring autonomous workflows, tool calling, and systems that can reason through multi-step tasks.
 
 ---
 
 ## 🔷 currently exploring
 
-* **AI/ML systems**: Integrating machine learning models into production applications, understanding model capabilities, and building intelligent user experiences.
-* **Full-stack architecture**: Designing scalable, maintainable systems that span from user interfaces to backend infrastructure.
-* **Cloud infrastructure**: Working with AWS, Redis for caching, and PostgreSQL for robust data management.
-* **Developer experience**: Building tools and systems that enhance productivity and streamline development workflows.
+* **Full-stack architecture:** Designing maintainable applications with scalable frontend and backend systems.
+* **AI/ML engineering:** Moving beyond API integration to understand how intelligent systems work.
+* **Cloud infrastructure:** AWS, Docker, Redis, PostgreSQL, and deployment workflows.
+* **Developer experience:** Exploring tools, automation, and workflows that make software development more efficient.
 
 ---
 
@@ -49,3 +62,4 @@ I build from zero. Whether it's frontend, backend, full-stack applications, or A
   </a>
   <img src="https://komarev.com/ghpvc/?username=Ankitmohanty2&style=flat&color=brightgreen" alt="Profile Views">
 </p>
+```
