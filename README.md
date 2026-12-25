@@ -1,4 +1,4 @@
-```html
+```markdown
 <div align="center">
   <h1>Ankit Mohanty</h1>
   <h3>Software Engineer | Full Stack Developer | AI/ML Enthusiast</h3>
@@ -6,8 +6,8 @@
 </div>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ankit-mohanty-3036ba209" target="_blank">linkedin</a> • 
-  <a href="https://github.com/Ankitmohanty2" target="_blank">github</a> • 
+  <a href="https://linkedin.com/in/ankit-mohanty-3036ba209" target="_blank">linkedin</a> •
+  <a href="https://github.com/Ankitmohanty2" target="_blank">github</a> •
   <a href="mailto:ankitmohanty23@outlook.com">email</a>
 </p>
 
@@ -15,7 +15,17 @@
 
 ## 🔷 my goto stack
 
-**typescript** · **javascript** · **python** · **react** · **next.js** · **node.js** · **express** · **mongodb** · **postgresql** · **redis** · **graphql** · **aws** · **docker** · **tailwind**
+**Languages:** TypeScript · JavaScript · Python
+
+**Frontend:** React · Next.js · React Native · Tailwind CSS
+
+**Backend:** Node.js · Express.js · REST APIs · GraphQL
+
+**Databases:** MongoDB · PostgreSQL · MySQL · Redis
+
+**AI & ML:** Generative AI · LLM Integration · Prompt Engineering · RAG · Embeddings · AI Agents
+
+**Cloud & DevOps:** AWS · Docker · Git · GitHub · Linux · Nginx · PM2 · CI/CD
 
 ---
 
@@ -23,30 +33,49 @@
 
 I enjoy building software from the ground up. I work across frontend, backend, mobile applications, cloud infrastructure, and AI-powered solutions.
 
-From designing interfaces and building APIs to integrating intelligent features and deploying applications, I enjoy working across the entire development lifecycle. My focus is on solving real problems and building software that people actually find useful.
+From designing interfaces and building APIs to integrating intelligent features and deploying applications, I enjoy working across the entire development lifecycle.
+
+I care about writing practical code, solving real problems, and building products that people actually find useful.
 
 ---
 
 ## 🔷 exploring AI & machine learning
 
-I'm interested in the intersection of software engineering and artificial intelligence.
+I'm interested in the intersection of software engineering and artificial intelligence, especially how AI and machine learning can solve real-world problems.
 
 * **Generative AI:** Building AI-powered applications using LLMs, prompt engineering, and AI APIs.
-* **AI Integration:** Connecting machine learning models and intelligent services with real-world applications.
+* **AI Integration:** Integrating machine learning models and intelligent services into production applications.
 * **RAG Systems:** Exploring retrieval-augmented generation, vector databases, embeddings, and semantic search.
 * **Machine Learning:** Learning model fundamentals, data processing, model evaluation, and practical ML applications.
-* **AI Agents:** Exploring autonomous workflows, tool calling, and systems that can reason through multi-step tasks.
+* **AI Agents:** Exploring autonomous workflows, tool calling, agentic systems, and multi-step task automation.
+* **Applied AI:** Turning AI capabilities into useful features and real-world software products.
 
 ---
 
 ## 🔷 currently exploring
 
-* **Full-stack architecture:** Designing maintainable applications with scalable frontend and backend systems.
-* **AI/ML engineering:** Moving beyond API integration to understand how intelligent systems work.
-* **Cloud infrastructure:** AWS, Docker, Redis, PostgreSQL, and deployment workflows.
-* **Developer experience:** Exploring tools, automation, and workflows that make software development more efficient.
+* **AI/ML Engineering:** Understanding machine learning fundamentals and building practical AI-powered applications.
+* **Full-stack Architecture:** Designing maintainable applications with scalable frontend and backend systems.
+* **Cloud Infrastructure:** Working with AWS, Docker, Redis, PostgreSQL, and deployment workflows.
+* **System Design:** Exploring API architecture, database design, caching, performance, and scalability.
+* **Developer Experience:** Building tools, automation, and workflows that improve development productivity.
 
 ---
+
+## 🔷 what I enjoy building
+
+* Full-stack web applications
+* Cross-platform mobile applications
+* REST APIs and backend systems
+* AI-powered applications and integrations
+* SaaS products and management platforms
+* Cloud-deployed applications and developer tools
+
+---
+
+## 🔷 let's connect
+
+I'm always interested in building interesting products, exploring new technologies, and connecting with people who enjoy solving problems through software.
 
 <p align="center">
   <a href="https://ankitmohanty.in" target="_blank">
