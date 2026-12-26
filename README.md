@@ -26,7 +26,7 @@ I care about writing practical, maintainable code and building products people a
 | :--- | :--- |
 | **Languages** | TypeScript · JavaScript · Python |
 | **Frontend & Mobile** | React · Next.js · React Native · Tailwind CSS |
-| **Backend** | Node.js · Express.js · REST APIs · GraphQL |
+| **Backend** | Node.js · Express.js · REST APIs · GraphQL. Django . Fast API |
 | **Databases** | MongoDB · PostgreSQL · MySQL · Redis |
 | **AI & ML** | Generative AI · LLM Integration · RAG · Embeddings · AI Agents |
 | **Cloud & DevOps** | AWS · Docker · Linux · Nginx · PM2 · Git · GitHub · CI/CD |
