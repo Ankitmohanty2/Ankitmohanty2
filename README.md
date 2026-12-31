@@ -14,7 +14,6 @@
 ---
 
 
-
 ## 👋 About Me
 
 I enjoy building software from the ground up—working across frontend, backend, mobile apps, cloud infrastructure, and AI-powered systems. From designing interfaces and architecting APIs to integrating LLMs and deploying to production, I like owning the full development lifecycle.
